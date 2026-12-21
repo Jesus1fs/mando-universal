@@ -1,3 +1,4 @@
+https://github.com/Jesus1fs/mando-universal/releases/latest/download/mando_remoto.py
 # Tutorial de instalación: mando a distancia para el móvil
 
 Con este mando controlas desde el móvil el reproductor que tienes abierto en el PC: play/pausa, saltos, volumen, pantalla completa, siguiente episodio y un touchpad para mover el ratón. Está pensado para Cinubo y se adapta a Netflix, Disney+, Prime Video, HBO Max y DAZN.
